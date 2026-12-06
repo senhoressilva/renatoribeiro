@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
+    "build": "node build.cjs",
     "dev": "node server.cjs",
     "start": "node server.cjs"
   }

@@ -1,0 +1,25 @@
+RENATO RIBEIRO - VERCEL + SUPABASE
+
+1. No Supabase, execute supabase/schema.sql no SQL Editor do projeto escolhido.
+   As tabelas rr_* usam RLS e nao permitem acesso anonimo/autenticado direto.
+2. Em Vercel > Settings > Environment Variables, configure em Production:
+   SUPABASE_URL: URL do projeto Supabase.
+   SUPABASE_SECRET_KEY: chave secret do Supabase (somente backend).
+   ADMIN_USERNAME: renatorrv
+   ADMIN_PASSWORD_HASH: valor do arquivo .env local (nunca a senha original).
+   APP_ORIGIN: endereco HTTPS publico exato, sem barra final.
+   NODE_ENV: production
+   A chave legada SUPABASE_SERVICE_ROLE_KEY tambem e aceita no lugar da secret.
+3. Root Directory: vazio ou ponto. Framework: Other. O vercel.json define o build.
+4. Faca um novo deploy depois de configurar as variaveis.
+
+LOCAL: Node.js 24+, npm run dev. Defina as variaveis no .env ignorado pelo Git.
+LOGIN: /advogado. Nenhuma senha esta no HTML ou JavaScript publico.
+CLIENTE: formulario no contato; descricao aceita ate 10.000 caracteres.
+O link privado entregue apos o envio permite consultar a resposta em /acompanhar.
+Nao ha notificacao automatica por e-mail ou WhatsApp. Quem possuir o link tem
+acesso a mensagem. Nao compartilhe. O token so e guardado como hash no banco.
+
+CHECKS: npm test e npm run build.
+Os testes automatizados usam um banco simulado; confirme tambem o fluxo completo
+no Supabase real apos configurar o projeto e a Vercel.

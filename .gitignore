@@ -1,6 +1,8 @@
 node_modules/
 dist/
 .vercel/
+data/
+*.sqlite*
 .env
 .env.*
 !.env.example
